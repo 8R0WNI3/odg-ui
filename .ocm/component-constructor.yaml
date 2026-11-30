@@ -36,11 +36,11 @@ resources:
       imageReference: "${DELIVERY_DASHBOARD_CHART_REF}"
   - name: busybox
     type: ociImage
-    version: 1.37.0
+    version: 1.38.0
     relation: external
     access:
       type: OCIImage/v1
-      imageReference: docker.io/library/busybox:1.37.0
+      imageReference: docker.io/library/busybox:1.38.0
   - name: odg-extension-definitions
     type: odg-extension
     version: "${VERSION}"
